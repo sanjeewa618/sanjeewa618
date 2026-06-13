@@ -53,7 +53,7 @@
 <div align="center">
   <h3>🐍 Contribution Snake</h3>
   <br>
-  <img src="https://github.com/Pasindu115530/Pasindu115530/raw/output/github-contribution-grid-snake.svg" alt="snake animation" />
+  <img src="https://github.com/sanjeewa618/sanjeewa618/raw/output/github-contribution-grid-snake.svg" alt="snake animation" />
 </div>
 
 <div align="center">
