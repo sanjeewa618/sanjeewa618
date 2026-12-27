@@ -1,77 +1,131 @@
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
+<!-- ================================================= -->
+<!--              ANIMATED DEVOPS HEADER               -->
+<!-- ================================================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:052E16,50:166534,100:22C55E&text=Sanjeewa%20Sandaruwan&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Cloud%20%26%20DevOps%20Enthusiast&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,25:052E16,60:166534,100:22C55E&text=Sanjeewa%20Sandaruwan&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=FULL-STACK%20DEVELOPER%20%7C%20CLOUD%20%26%20DEVOPS%20ENGINEER&descSize=15&descAlignY=55&animation=fadeIn&stroke=22C55E&strokeWidth=1" width="100%"/>
 
 <br/>
 
-<!-- TYPING ANIMATION -->
+<!-- ANIMATED TYPING -->
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=700&lines=Computer+Science+Undergraduate+%F0%9F%8E%93;Full-Stack+%26+Mobile+App+Developer+%F0%9F%92%BB;Cloud+%26+DevOps+Enthusiast+%E2%98%81%EF%B8%8F;Exploring+AI%2C+ML+%26+Emerging+Technologies+%F0%9F%A4%96;Building+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=4ADE80&center=true&vCenter=true&width=750&lines=Computer+Science+Undergraduate+%F0%9F%8E%93;Full-Stack+%26+Mobile+App+Developer+%F0%9F%92%BB;Cloud+Computing+%26+DevOps+Enthusiast+%E2%98%81%EF%B8%8F;Exploring+Docker+%7C+Kubernetes+%7C+AWS+%F0%9F%9A%80;Building+Scalable+Cloud-Native+Solutions+%F0%9F%92%9A;Automate.+Deploy.+Innovate.+%E2%9A%A1" alt="Typing Animation"/>
 </a>
 
 <br/><br/>
 
+<!-- SOCIAL / PROFILE BADGES -->
+
+<a href="https://github.com/sanjeewa618">
 <img src="https://komarev.com/ghpvc/?username=sanjeewa618&style=for-the-badge&color=238636&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/sanjeewa618?style=for-the-badge&color=238636&label=FOLLOWERS"/>
+</a>
+<a href="https://github.com/sanjeewa618?tab=followers">
+<img src="https://img.shields.io/github/followers/sanjeewa618?style=for-the-badge&color=238636&logo=github&label=FOLLOWERS"/>
+</a>
+
+<br/><br/>
+
+<!-- DEVOPS TECHNOLOGY IDENTITY -->
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions,linux&theme=dark" />
+
+<br/>
+
+<sub>☁️ Cloud Infrastructure • ⚙️ Automation • 🚀 Continuous Deployment</sub>
 
 </div>
 
 ---
+
+<!-- ABOUT ME -->
 
 ## 👨‍💻 About Me
 
 <div align="center">
 
-<img align="right" width="300" src="https://github-readme-stats.vercel.app/api?username=sanjeewa618&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&rank_icon=github"/>
+<img align="right" width="290" src="https://github-readme-stats.vercel.app/api?username=sanjeewa618&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&rank_icon=github"/>
 
 </div>
 
-Hi! I'm **Sanjeewa Sandaruwan**, a passionate Computer Science undergraduate at the **University of Sri Jayewardenepura, Sri Lanka**.
+Hey there! I'm **Sanjeewa Sandaruwan**, a passionate Computer Science undergraduate at the **University of Sri Jayewardenepura, Sri Lanka**.
 
-I'm interested in building practical, scalable, and innovative software solutions while continuously exploring modern technologies.
+I enjoy transforming ideas into practical software solutions and exploring the technologies that power modern applications and cloud infrastructure.
 
 - 🎓 B.Comp (Hons) in Computer Science
 - 💻 Full-Stack & Mobile Application Development
 - ☁️ Cloud Computing & DevOps Engineering
-- 🤖 Artificial Intelligence & Machine Learning
-- 🔭 Exploring AWS, Docker & Kubernetes
-- 🌱 Continuously learning and building new things
+- 🐳 Exploring Docker & Kubernetes
+- ⚙️ Learning CI/CD & Infrastructure as Code
+- 🤖 Interested in AI & Machine Learning
+- 🚀 Passionate about scalable and reliable systems
 
 <br clear="right"/>
 
 ---
 
-## ⚡ Tech Stack & Tools
+<!-- TECHNOLOGY STACK -->
+
+## 🛠️ Technology Stack & Tools
 
 <div align="center">
 
-### Programming Languages
+### 💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css&theme=dark"/>
 
-### Frontend & Backend Development
+<br/><br/>
+
+### 🌐 Frontend & Backend Development
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,tailwind&theme=dark"/>
 
-### Databases & Data Management
+<br/><br/>
+
+### 🗄️ Databases & Data Management
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,prisma&theme=dark"/>
 
-### Cloud & DevOps
+<br/><br/>
+
+### ☁️ Cloud Computing & DevOps
 
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions,linux&theme=dark"/>
 
-### AI / ML & Development Tools
+<br/><br/>
+
+### 🤖 AI / ML & Development Tools
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,git,github,vscode,postman&theme=dark"/>
 
 </div>
 
 ---
+
+<!-- CURRENT FOCUS -->
+
+## ⚙️ Currently Exploring
+
+<div align="center">
+
+| Area | Technologies |
+|:---|:---|
+| Cloud Computing | AWS |
+| Containerization | Docker |
+| Container Orchestration | Kubernetes |
+| Infrastructure as Code | Terraform |
+| CI/CD Automation | GitHub Actions |
+| Monitoring | Prometheus & Grafana |
+| Operating Systems | Linux |
+| AI / ML | PyTorch & TensorFlow |
+
+</div>
+
+---
+
+<!-- PROJECTS -->
 
 ## 🚀 Featured Projects
 
@@ -92,12 +146,14 @@ I'm interested in building practical, scalable, and innovative software solution
 <br/><br/>
 
 <a href="https://github.com/sanjeewa618?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-238636?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20All%20Repositories-238636?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
+
+<!-- GITHUB STATISTICS -->
 
 ## 📊 GitHub Statistics
 
@@ -115,6 +171,8 @@ I'm interested in building practical, scalable, and innovative software solution
 
 ---
 
+<!-- CONTRIBUTION ACTIVITY -->
+
 ## 🔥 GitHub Contribution Activity
 
 <div align="center">
@@ -123,15 +181,15 @@ I'm interested in building practical, scalable, and innovative software solution
 
 <br/><br/>
 
-<!-- Contribution Activity Graph -->
+<!-- CONTRIBUTION GRAPH -->
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjeewa618&bg_color=0D1117&color=4ADE80&line=22C55E&point=86EFAC&area=true&area_color=14532D&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjeewa618&bg_color=0D1117&color=4ADE80&line=22C55E&point=86EFAC&area=true&area_color=14532D&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Activity"/>
 
 <br/><br/>
 
-<!-- GitHub Contribution Calendar -->
+<!-- GREEN CONTRIBUTION CALENDAR -->
 
-<img src="https://ghchart.rshah.org/22C55E/sanjeewa618" width="100%" alt="GitHub Green Contribution Calendar"/>
+<img src="https://ghchart.rshah.org/22C55E/sanjeewa618" width="100%" alt="GitHub Contribution Calendar"/>
 
 <br/><br/>
 
@@ -145,6 +203,8 @@ I'm interested in building practical, scalable, and innovative software solution
 
 ---
 
+<!-- ACHIEVEMENTS -->
+
 ## 🏆 GitHub Achievements
 
 <div align="center">
@@ -155,7 +215,9 @@ I'm interested in building practical, scalable, and innovative software solution
 
 ---
 
-## 🌐 Connect With Me
+<!-- CONNECT -->
+
+## 🌐 Let's Connect
 
 <div align="center">
 
@@ -173,8 +235,12 @@ I'm interested in building practical, scalable, and innovative software solution
 
 <br/><br/>
 
-### 💚 Build. Learn. Innovate. Repeat.
+### 💚 Automate. Build. Deploy. Innovate.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,50:166534,100:052E16&height=130&section=footer" width="100%"/>
+<sub>Thanks for visiting my GitHub profile! Let's build something amazing together.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:22C55E,50:166534,100:020617&section=footer" width="100%"/>
 
 </div>
